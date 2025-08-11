@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+</head>
+<style>
+    body{
+        background-color: #07553b;
+    }
+    .form{
+        display: flex;
+        flex-direction: row;
+        text-align: left;
+        align-items: center;
+        justify-content: center;
+        margin-top: 100px;
+       
+    }
+    .login{
+        background-color: #07553b ;
+        height: 500px;
+        width: 400px;
+        text-align: center;
+        display: flex;
+        border: 2px solid #ced46a;
+        align-items: center;
+        flex-direction: column;
+        gap: 8px;
+        border-radius: 24px;
+        color: #ced46a;
+        box-shadow: 3px 3px 8px 3px  #ced46a;
+    }
+    form{
+        margin: 0px;
+        padding: 14px;
+        align-items: center;
+    }
+    h1{
+        background-color: #ced46a ;
+        margin-top: 0%;
+        padding: 18px;
+        border-radius: 0px 0px 12px 12px;
+        font-family: poppins;
+        color: #07553b;
+        margin-bottom: 0%;
+    }
+    input{
+        width: 240px;
+        padding: 12px;
+        margin: 12px;
+        border-radius: 24px;
+        background-color: #ced46a; 
+        color: #07553b;
+    }
+    label{
+        font-size: 24px;
+        font-family: poppins;
+    }
+    button{
+        width: 100px;
+        padding: 12px;
+        border-radius: 24px;
+        margin-bottom: 0px;
+        background-color: #07553b;
+        border: #ced46a 2px solid;
+        color: #ced46a;
+        font-family: poppins;
+        
+    }
+    h2{
+        color: #ced46a;
+        margin: 0%;
+    }
+    a{
+        margin-top: 2px;
+        color: #ced46a;
+        margin-bottom: 12px;
+        text-decoration: none;
+    }
+</style>
+<body>
+     <div class="form">
+        <div class="login">
+            <h1>LOG IN</h1>
+            <h2>WELCOME TO YOUNG DEVELOPER</h2>
+            <form action="">
+                <label for="username">User name</label><br>
+                <input type="text" name="username" id="username" required><br>
+                <label for="">Password</label><br>
+                <input type="password" name="password" id="password" required ><br>
+                <button type="submit" onclick="SubmitEvent()">LOGIN</button><br>    
+            </form>
+            
+            <a href="">I already have account</a>
+            
+            
+        </div>
+     </div>
+</body>
+<script>
+    
+    function SubmitEvent(){
+        const names="ahak";
+        const passwords="ahak1212";
+        
+        const name=document.getElementById("username").value;
+        const password =document.getElementById("password").value;
+   
+        
+        if(name===names && password===passwords){
+            alert("login seccusful")
+
+        }else{
+            alert("invalid username or password")
+        }
+        
+    }
+</script>
+</html>
